@@ -9,10 +9,10 @@ description: "Task list for branch/member management feature implementation"
 
 ## Phase 1: Setup (Shared Infrastructure)
 
-- [ ] T001 Create project structure per implementation plan (src/, tests/, contracts/, etc.)
-- [ ] T002 Initialize .NET 10 Blazor Hybrid project in src/BranchMemberManagement/
-- [ ] T003 [P] Configure linting, formatting, and static analysis tools (e.g., .editorconfig, analyzers)
-- [ ] T004 [P] Add CI/CD pipeline for build, test, and deploy (GitHub Actions/Azure DevOps)
+- [x] T001 Create project structure per implementation plan (src/, tests/, contracts/, etc.)
+- [x] T002 Initialize .NET 10 Blazor Hybrid project in src/BranchMemberManagement/
+- [x] T003 [P] Configure linting, formatting, and static analysis tools (e.g., .editorconfig, analyzers)
+- [x] T004 [P] Add CI/CD pipeline for build, test, and deploy (GitHub Actions/Azure DevOps)
 
 ---
 

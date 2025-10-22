@@ -1,0 +1,69 @@
+# .NET build artifacts
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+**/TestResults/
+**/[Cc]overage/
+
+# Source control
+**/.git/
+.gitignore
+.dockerignore
+
+# Development configs
+**/*.Development.json
+**/*.Local.json
+**/.env*
+**/*.user
+**/*.userosscache
+**/*.sln.docstates
+
+# Dependencies
+**/node_modules/
+**/.mauipackages/
+**/.maui/
+**/packages/
+
+# Build results
+**/[Dd]ebug/
+**/[Rr]elease/
+**/x64/
+**/x86/
+**/build/
+**/[Bb]in/
+**/[Oo]bj/
+**/[Oo]ut/
+**/msbuild.log
+**/msbuild.err
+**/msbuild.wrn
+
+# Logs and databases
+**/*.log
+**/*.sqlite
+**/*.mdf
+**/*.ldf
+
+# IDE files
+**/.idea/
+**/.vs/
+**/*.suo
+**/*.user
+**/*.userosscache
+**/*.sln.docstates
+**/*.userprefs
+
+# Test files
+**/TestResults/
+**/*.trx
+**/*.coverage
+**/*.coveragexml
+
+# Documentation
+**/*.md
+LICENSE
+*.txt
+
+# Misc
+.DS_Store
+Thumbs.db
